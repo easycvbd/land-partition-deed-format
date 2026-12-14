@@ -1,51 +1,33 @@
-# Land Partition Deed Format — Easy CV BD | জমি বন্টননামা দলিল ফরম্যাট
+# জমি বন্টননামা দলিল ফরম্যাট — Land Partition Deed Bangladesh
 
-**Land partition deed (জমি বন্টননামা) format/generator for Bangladesh.** Divide land among owners/heirs with the Easy CV BD legal generator — parties, shares, dag/khatian and schedule — then download/print. Public demo/SEO guide only, README only, no source code. Format guide, not legal advice.
+ওয়ারিশ বা যৌথ মালিকদের মধ্যে জমি ভাগ করে নেওয়ার লিখিত দলিলই **বন্টননামা (partition deed)**। Easy CV BD-এর এই generator দিয়ে পক্ষ, প্রত্যেকের অংশ ও জমির তফসিলসহ একটি গোছানো বন্টন দলিলের খসড়া তৈরি করে print করা যায়।
 
-**বাংলাদেশের জন্য জমি বন্টননামা দলিল ফরম্যাট/জেনারেটর।** Easy CV BD লিগ্যাল জেনারেটর দিয়ে পক্ষ, অংশ, দাগ/খতিয়ান ও তফসিলসহ জমি বণ্টন দলিল তৈরি করে ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই। ফরম্যাট গাইড, আইনি পরামর্শ নয়।
+👉 **[বন্টননামা দলিল তৈরি করুন](https://easycvbd.com/legal/partition_deed_format.php)** · [সব আইনি ডকুমেন্ট](https://easycvbd.com/legal/index.php)
 
-## Live generator / লাইভ জেনারেটর
+## দলিলে যা যা থাকে
 
-👉 https://easycvbd.com/legal/partition_deed_format.php
+- **পক্ষদ্বয়ের পরিচয়** — সব ওয়ারিশ/মালিকের নাম-ঠিকানা
+- **প্রত্যেকের অংশ (share)** — কে কতটুকু জমি পাচ্ছেন তার স্পষ্ট বিবরণ
+- **জমির তফসিল** — মৌজা, খতিয়ান ও দাগ নম্বরসহ জমির পরিচয়
+- **সম্মতির বক্তব্য** — সব পক্ষের সম্মতিতে ভাগ হয়েছে তার উল্লেখ
+- **সাক্ষী ও স্বাক্ষর** — সব পক্ষ ও সাক্ষীদের স্বাক্ষরের জায়গা
 
-All legal tools / সব লিগ্যাল টুল: https://easycvbd.com/legal/index.php | Main site / মূল সাইট: https://easycvbd.com/
+## কীভাবে তৈরি করবেন
 
-## Features (English)
+1. Generator-এ পক্ষ, অংশ ও জমির তথ্য পূরণ করুন।
+2. দাগ-খতিয়ান ও অংশের হিসাব সবাই মিলে যাচাই করুন।
+3. Download/print করে রেজিস্ট্রি সম্পন্ন করুন।
 
-- Land partition deed format for Bangladesh
-- Party, share, dag/khatian and schedule sections
-- Fill-in generator, print-ready output
-- Mobile and computer friendly
+## সাধারণ প্রশ্ন
 
-## ফিচারসমূহ (বাংলা)
+**বন্টন দলিলে রেজিস্ট্রি লাগবে কি?**
+বন্টন দলিলে সাধারণত রেজিস্ট্রি প্রয়োজন হয় — স্থানীয় সাব-রেজিস্ট্রি অফিসে যাচাই করুন।
 
-- বাংলাদেশের জন্য জমি বন্টননামা দলিল ফরম্যাট
-- পক্ষ, অংশ, দাগ/খতিয়ান ও তফসিল সেকশন
-- পূরণযোগ্য জেনারেটর, প্রিন্ট-রেডি আউটপুট
-- মোবাইল ও কম্পিউটারে চলে
+**একজন ওয়ারিশ রাজি না হলে?**
+সবার সম্মতি ছাড়া বন্টন কঠিন হয়; আইনজীবীর মাধ্যমে সমাধান খুঁজুন।
 
-## How to use / কীভাবে ব্যবহার করবেন
+*এটি প্রচলিত ফরম্যাটের খসড়া, আইনি পরামর্শ নয়।*
 
-1. Open the live generator. / লাইভ জেনারেটর খুলুন।
-2. Enter land and party details carefully. / জমি ও পক্ষের তথ্য সতর্কভাবে দিন।
-3. Download/print; register as required. / ডাউনলোড/প্রিন্ট করুন; প্রয়োজনে রেজিস্ট্রি করুন।
+---
 
-## Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live generator above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ জেনারেটর উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-land partition deed format, jomi bontonnama, partition deed bangladesh, জমি বন্টননামা, বন্টন দলিল ফরম্যাট, জমি বণ্টন, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Legal advice?** No, format guide only; consult a lawyer/deed writer.
-**Registration?** Usually required for partition deeds; verify locally.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**আইনি পরামর্শ কি?** না, শুধু ফরম্যাট গাইড; আইনজীবী/দলিল লেখকের পরামর্শ নিন।
-**রেজিস্ট্রি লাগবে কি?** বন্টন দলিলে সাধারণত লাগে; স্থানীয়ভাবে যাচাই করুন।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — আইনি ডকুমেন্ট ও career tools: [easycvbd.com](https://easycvbd.com/)*
